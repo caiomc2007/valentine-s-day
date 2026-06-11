@@ -1,0 +1,137 @@
+body{
+   
+background-color: white;
+ font-family: Arial, Helvetica, sans-serif;
+}
+
+ h1{text-align: center;
+text-decoration: underline ;}
+
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    align-items: center;
+    padding: 16px;
+  }
+
+  a{
+    color: white;
+    text-decoration: none;
+  }
+
+  img{
+    width: 250;
+    height: 250px;
+    
+  }
+
+  .center{
+    text-align: center;
+  }
+  
+    header {
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+    display: block;
+    unicode-bidi: isolate;
+    text-align: center;
+  }
+  footer{
+    color: white;
+    background-color: #333;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+  }
+
+  .container{
+    margin: 2rem 15%;
+    padding: 2rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s ease;
+    background-color: white;
+    color: black;
+  }
+
+  .line{
+       display: flex;
+    align-items: flex-start;
+    gap: 2rem; 
+  }
+
+.imagem {
+    flex: 0 0 30%;
+}
+
+ .texto {
+    flex: 0 0 65%;
+    background: white;
+    padding: 1rem;
+    border: 1px solid black;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+    text-align: justify;
+ }
+
+ nav a.ativo {
+    border-bottom: 2px solid #fff;
+    padding-bottom: 2px;
+    color: #ffd700;
+    transition: all 0.3s ease;
+    
+ }
+
+ nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    
+ }
+
+ .home-fundo {
+    position: relative;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+    padding: 0px;
+    margin: 0px;
+ }
+
+ .conteudo-home {
+    position: relative;
+    z-index: 3;
+    padding: 2rem;
+ }
+
+
+
+ .home-fundo::before {
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 90%;
+    background-image: url(https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/06/rosa-e-presente-presente-em-fundo-de-madeira-dia-dos-namorados.jpg?w=1200&h=900&crop=1);
+    background-size: cover;
+    z-index: 1;
+    background-position: center center;
+    animation: 10s ease-in-out 0s infinite alternate none running zoom;
+}
+
+.home-fundo::after {
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 2;
+}
